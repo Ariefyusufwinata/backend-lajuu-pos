@@ -439,6 +439,15 @@ This project is licensed under the MIT License.
 
 ---
 
-# 👨‍💻 Author
+# 👨‍💻 Authors & Contributors
 
-Developed with 🤍 using Golang with Clean Architecture principles.
+Built with 🤍 using Golang and Clean Architecture principles.  
+Designed for scalability, maintainability, and long-term performance.
+
+## ✨ Core Team
+
+- ⚡ 2NDK
+- 🌸 ClaraMartha
+- 🗡️ NeroOfDemon
+
+> “Code is not just written — it is crafted.”
