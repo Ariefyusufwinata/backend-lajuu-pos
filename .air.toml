@@ -1,9 +1,9 @@
 root = "."
-tmp_dir = "tmp"
+tmp_dir = "app/modules/tmp"
 
 [build]
-cmd = "go build -o ./tmp/main.exe ./app/main.go"
-bin = "tmp/main.exe"
+cmd = "go build -o ./app/modules/tmp/main.exe ./app/main.go"
+bin = "app/modules/tmp/main.exe"
 
 include_ext = ["go"]
 exclude_dir = ["tmp", "vendor"]
